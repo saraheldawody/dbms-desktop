@@ -1,0 +1,14 @@
+# Core dependencies
+psycopg2-binary>=2.9  # PostgreSQL driver
+# Optional alternative if you want async/modern variant:
+# psycopg[binary]>=3.1
+
+# UI - Tkinter is built into Python (no need to install separately)
+# But ttkbootstrap can be added if you want modern styles:
+# ttkbootstrap>=1.10.1
+
+# Utility
+dataclasses; python_version < '3.7'
+
+# Optional packaging
+pyinstaller>=6.0  # if you want to build a .exe or .app
